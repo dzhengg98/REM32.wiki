@@ -4,6 +4,6 @@ Welcome to the rem32 wiki! Rem32 is a photo-sharing platform that is a clone of 
 
 - [MVP List](https://github.com/dzhengg98/rem32/wiki/MVP-List)
 - [Database Schema](https://github.com/dzhengg98/rem32/wiki/Database-Schema)
-- [Sample State](https://github.com/dzhengg9/rem32/wiki/Sample-State)
+- [Sample State](https://github.com/dzhengg98/rem32/wiki/Sample-State)
 - [Backend Routes](https://github.com/dzhengg98/rem32/wiki/Backend-Routes)
 - [Frontend Routes](https://github.com/dzhengg98/rem32/wiki/Frontend-Routes)
