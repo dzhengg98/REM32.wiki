@@ -8,6 +8,7 @@ Rem32 is a 500px clone, a social media application which allows users to share p
  - users will have the ability to upload their own pictures
  - users will have the ability to delete their own pictures
  - users will have the ability to add/edit their pictures title and description
+ - users will have the ability to add tags to their photos
 
 ## 4. Follows/Likes
  - users will have the ability to follow other users
@@ -24,3 +25,7 @@ Rem32 is a 500px clone, a social media application which allows users to share p
 ## 7. Production README
 
 ## 8. Bonuses
+ - comments
+ - search images by photo names, search images by photo tags, search by trending(most likes)
+ - galleries
+
