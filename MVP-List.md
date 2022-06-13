@@ -3,6 +3,9 @@ Rem32 is a 500px clone, a social media application which allows users to share p
 ## 1. Hosting on Heroku
 
 ## 2. User Authentication
+ - users can sign in, sign out and sign up
+ - new users has access to demo user feature
+ - only signed in users can have access to user features
 
 ## 3. Post/Upload Pictures
  - users will have the ability to upload their own pictures
@@ -26,6 +29,7 @@ Rem32 is a 500px clone, a social media application which allows users to share p
 
 ## 8. Bonuses
  - comments
- - search images by photo names, search images by photo tags, search by trending(most likes)
+ - discover/search page (search images by photo names, search images by photo tags, search by trending(most likes))
+ - notifications
  - galleries
 
