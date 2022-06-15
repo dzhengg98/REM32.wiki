@@ -30,12 +30,12 @@
         likes: {
               0:{
                   id: 0,
-                  liker_id: 0,
+                  likerId: 0,
                   photoId: 0,
                 },
               1: {
                 id: 1,
-                liker_id: 1,
+                likerId: 1,
                 photoId: 1,
               }
         },
@@ -55,13 +55,13 @@
             0:{
                 id: 0,
                 photoId: 0,
-                commentor_id: 1,
+                commentorId: 1,
                 comment: "Nice board games!",
             },
             1: {
                 id: 1,
                 photoId: 1,
-                commentor_id: 0,
+                commentorId: 0,
                 comment: "Love the hats!",
             }
         }
