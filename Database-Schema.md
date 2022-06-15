@@ -27,7 +27,7 @@
 |------------|-----------|---------|
 | `id`       | id        | not null, primary key |
 | `liker_id` | integer   | not null, indexed, foreign key |
-| `liked_id` | integer   | not null, indexed, foreign key |
+| `photo_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -39,3 +39,11 @@
 | `followee_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+### `comments`
+|column name | data type | details |
+|------------|-----------|---------|
+| `id`       | id        | not null, primary key |
+| `photo_id` | integer   | not null, indexed, foreign key |
+| `commentor_id` | integer | not null, indexed, foreign key |
+| `comment`  | string    | not null |
