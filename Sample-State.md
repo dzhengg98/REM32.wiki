@@ -17,14 +17,14 @@
                 title: "Kin Ka's Board games",
                 description: "Kin Ka has many board games",
                 uploaderId: 0,
-                tags: [games, boardgames, NY, game_nights]
+                tags: ["games", "boardgames", "NY", "game_nights"]
             },
             1: {
                 id: 1,
                 title: "Ayce's many hats",
                 description: "Ayce has many hats",
                 uploaderId: 1,
-                tags: [hats, fashion, cool, LA]
+                tags: ["hats", "fashion", "cool", "LA"]
             }
         },
         likes: {
