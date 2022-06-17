@@ -28,4 +28,5 @@
 
 `COMMENTS`
 - `POST /api/comments`
+- 'PATCH /api/comments/:id`
 - `DELETE /api/comments/:id`
