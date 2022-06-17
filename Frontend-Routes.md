@@ -1,1 +1,29 @@
-Frontend routes
+# Frontend routes
+
+- `/`
+  - `Splash`
+- `/login`
+  - `login form`
+- `/signup`
+  - `signup form`
+- `/home`
+- `/user/:userId`
+  - `ProfileComponent`
+  - `PostIndex`
+    - `PostIndexItem`
+- `/upload`
+  - `Upload page`
+- `/popular`
+  - `ImageIndex`
+    - `ImageIndexItem`
+- `/photos/:photoId`
+  - `image`
+  - `uploader`
+  - `title`
+  - `description`
+  - `likes`
+  - `tags`
+  - `follow`
+  - `comments`
+- `/logout`
+  - `redirect to splash`
