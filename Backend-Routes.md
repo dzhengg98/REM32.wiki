@@ -28,5 +28,5 @@
 
 `COMMENTS`
 - `POST /api/comments` - adds a comment
-- 'PATCH /api/comments/:id` - edits a comment
+- `PATCH /api/comments/:id` - edits a comment
 - `DELETE /api/comments/:id` - deletes a comment
