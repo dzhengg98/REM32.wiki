@@ -11,7 +11,7 @@
                 username: "Ayce in Space"
             }
         },
-        photos: {
+        images: {
             0: {
                 id: 0,
                 title: "Kin Ka's Board games",
@@ -31,12 +31,12 @@
               0:{
                   id: 0,
                   likerId: 0,
-                  photoId: 0,
+                  imageId: 0,
                 },
               1: {
                 id: 1,
                 likerId: 1,
-                photoId: 1,
+                imageId: 1,
               }
         },
         follows: {
@@ -54,13 +54,13 @@
         comments: {
             0:{
                 id: 0,
-                photoId: 0,
+                imageId: 0,
                 commentorId: 1,
                 comment: "Nice board games!",
             },
             1: {
                 id: 1,
-                photoId: 1,
+                imageId: 1,
                 commentorId: 0,
                 comment: "Love the hats!",
             }
