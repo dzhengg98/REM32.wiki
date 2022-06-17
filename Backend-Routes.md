@@ -19,10 +19,13 @@
 - `DELETE /api/images/:id`
 
 `LIKES`
--
+- `POST /api/likes`
+- `DELETE /api/likes/:id`
 
 `FOLLOW`
-- 
+- `POST /api/follows`
+- `DELETE /api/follows/:id`
 
 `COMMENTS`
-- 
+- `POST /api/comments`
+- `DELETE /api/comments/:id`
