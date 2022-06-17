@@ -12,7 +12,7 @@
 - `POST /api/session` - logs in user
 - `DELETE api/session` - log out
 
-`PHOTOS`
+`IMAGES`
 - `GET /api/images/:id`
 - `POST /api/images`
 - `PATCH /api/images/:id`
