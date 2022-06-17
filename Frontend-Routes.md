@@ -16,7 +16,7 @@
 - `/popular`
   - `ImageIndex`
     - `ImageIndexItem`
-- `/photos/:photoId`
+- `/images/:imageId`
   - `image`
   - `uploader`
   - `title`
