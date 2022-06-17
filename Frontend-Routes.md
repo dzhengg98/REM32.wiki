@@ -3,9 +3,9 @@
 - `/`
   - `splash`
 - `/login`
-  - `loginFormContainer`
+  - `sessionForm`
 - `/signup`
-  - `signupFormContainer`
+  - `sessionForm`
 - `/home`
 - `/user/:userId`
   - `profileComponent`
