@@ -10,7 +10,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-### `photos`
+### `images`
 
 |column name | data type | details |
 |------------|-----------|---------|
