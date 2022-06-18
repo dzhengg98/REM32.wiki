@@ -1,29 +1,31 @@
 # Frontend routes
 
 - `/`
-  - `splash`
+  - `Splash`
 - `/login`
-  - `sessionForm`
+  - `SessionForm`
 - `/signup`
-  - `sessionForm`
+  - `SessionForm`
 - `/home`
+  - `PostIndex`
+    - `PostIndexItem`
 - `/user/:userId`
-  - `profileComponent`
-  - `postIndex`
-    - `postIndexItem`
-- `/upload`
-  - `uploadPage`
-- `/popular`
-  - `imageIndex`
-    - `imageIndexItem`
+  - `ProfileComponent`
+  - `PostIndex`
+    - `PostIndexItem`
+- `/image/new`
+  - `ImageForm`
 - `/images/:imageId`
-  - `image`
-  - `uploader`
-  - `title`
-  - `description`
-  - `likes`
-  - `tags`
-  - `follow`
-  - `comments`
+  - `ImageShow`
+    - `image`
+    - `uploader`
+    - `title`
+    - `description`
+    - `likes`
+    - `tags`
+    - `follow`
+    - `comments`
+- `/images/:imageId/edit`
+  - `ImageForm`
 - `/logout`
   - `redirect to splash`
