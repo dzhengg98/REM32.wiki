@@ -16,18 +16,18 @@ Rem32 is a 500px clone, a social media application which allows users to share p
 - users can: 
     - view posted images
 
-## 4. Follows/Likes - 2 days 
+## 4. Profile Page - 2 days
+ - Users have a public profile page that has info about the user
+
+## 5. Follows/Likes - 2 days 
  - logged in users have the ability to:
     - follow other users
     - like other users' images
 
-## 5. Home Feed - 2 days 
+## 6. Home Feed - 2 days 
  - logged in users have the ability to: 
     - view their own home feed
     - see their followed users' image posts
-
-## 6. Profile Page - 2 days
- - Users have a public profile page that has info about the user
 
 ## 7. Production README - 1 day
 
