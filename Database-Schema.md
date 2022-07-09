@@ -42,7 +42,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-- index on `liker_id`, `photo_id`
+- index on `liker_id`, `image_id`
 - `liker_id` references `users`
 - `image_id` references `images`
 - `belongs_to liker`
@@ -71,7 +71,7 @@
 | `commentor_id` | integer | not null, indexed, foreign key |
 | `comment`  | string    | not null |
 
-- index on `photo_id`, `commentor_id`
+- index on `image_id`, `commentor_id`
 - `image_id` references `images`
 - `commentor_id` references `users`
 - `belongs to image`
